@@ -14,3 +14,4 @@ Detail lives in the reference files below; read whichever ones are relevant to t
 - `references/patterns.md` — layout/readability, language idioms, modern framework features, null handling, async/concurrency, disposal.
 - `references/testing.md` — unit test conventions.
 - `references/logging.md` — logging conventions (coherent story, log levels, start/end patterns, event/request logging, separators).
+- `references/ui-numeric-input.md` — read when implementing or reviewing numeric-only WPF or Avalonia fields: reject invalid typing and paste before insertion, preserve selection behavior, and test actual input events.
